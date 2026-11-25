@@ -8,12 +8,8 @@
 #ifndef USER_DISPLAY
 #define USER_DISPLAY
 
-void display_start()
-{
-
-}
+void display_start();
+void setup_display();
 
 
 #endif
-
-

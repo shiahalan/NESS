@@ -1,10 +1,4 @@
-#ifndef DISPLAY
-#define DISPLAY_INIT
+#include "display.h"
 
 
-
-
-
-
-
-#endif 
+void init_display()
