@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 // DO A VERY BASIC DISPLAY
 // MAYBE JUST SOMETHING THAT SAYS
 // HELLO!, NESS. Maybe a bootup that goes from NESS --> MAIN DASH
@@ -13,3 +14,10 @@ void setup_display();
 
 
 #endif
+=======
+#pragma once
+#include <lvgl.h>
+#define BUF_ROWS 40
+
+void test_ui_init();
+>>>>>>> refs/remotes/origin/main
