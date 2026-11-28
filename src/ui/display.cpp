@@ -6,8 +6,6 @@ static uint8_t draw_buf[LCD_HOR_RES * BUF_ROWS * 2];
 static lv_obj_t* status_label;
 static uint32_t tap_count = 0;
 
-void init_display()
-=======
 static uint32_t lvgl_tick() { return millis(); }
 
 static void button_event_cb(lv_event_t* e) {
