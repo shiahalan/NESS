@@ -1,12 +1,13 @@
-// DO A VERY BASIC DISPLAY
-// MAYBE JUST SOMETHING THAT SAYS
-// HELLO!, NESS. Maybe a bootup that goes from NESS --> MAIN DASH
-// MAIN DASHBOARD DOESNT NEED TO BE FILLED OUT
-// JUST PUT HELLO OR SOMETHING
+/**
+ * @file display.h
+ * @brief Provides helper function display_init() to initialize and configure display, touch, and UI drivers.
+ */
 
-// ASSIGNED TO: Jonathan, Howard
 #pragma once
+
 #include <lvgl.h>
+
 #define BUF_ROWS 40
 
-void test_ui_init();
+/// @brief Initialize LVGL, display driver (LovyanGFX), and touch input.
+void display_init();

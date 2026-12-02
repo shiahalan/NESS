@@ -1,4 +1,4 @@
-#define TEST_LOGGER // TEST_UI or TEST_WIFI or TEST_LOGGER
+#define TEST_UI // TEST_UI or TEST_WIFI or TEST_LOGGER
 
 #include <Arduino.h>
 #include "config.h"
@@ -22,19 +22,21 @@ void loop() {
 
 #ifdef TEST_UI
 #include "ui/display.h"
+#include "ui/ui_manager.h"
 void setup() {
     Serial.begin(115200);
     delay(500);
     Serial.println("Starting LVGL.");
 
-    test_ui_init();
+    display_init();
+    ui_manager_init();
 
     Serial.println("LVGL initialization finished.");
 }
 
 void loop() {
-    lv_timer_handler();
-    delay(1);
+    ui_manager_tick();
+    delay(5);
 }
 #endif
 

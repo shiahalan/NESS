@@ -7,7 +7,6 @@
 #define LV_INDEV_DEF_READ_PERIOD 10
 #define LV_DEF_REFR_PERIOD 10
 
-// Enabling widgets and fonts for initial test
 #define LV_FONT_MONTSERRAT_14 1
 #define LV_FONT_MONTSERRAT_20 1
 #define LV_USE_LABEL 1
